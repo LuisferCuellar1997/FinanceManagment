@@ -1,0 +1,181 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\luisf\\source\\repos\\FinanceManager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{54676CF0-083F-4F3C-AE5D-AE49F48823FB}|Infraestructure\\Infraestructure.csproj|c:\\users\\luisf\\source\\repos\\financemanager\\infraestructure\\context\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54676CF0-083F-4F3C-AE5D-AE49F48823FB}|Infraestructure\\Infraestructure.csproj|solutionrelative:infraestructure\\context\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54676CF0-083F-4F3C-AE5D-AE49F48823FB}|Infraestructure\\Infraestructure.csproj|c:\\users\\luisf\\source\\repos\\financemanager\\infraestructure\\interfaces\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54676CF0-083F-4F3C-AE5D-AE49F48823FB}|Infraestructure\\Infraestructure.csproj|solutionrelative:infraestructure\\interfaces\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54676CF0-083F-4F3C-AE5D-AE49F48823FB}|Infraestructure\\Infraestructure.csproj|c:\\users\\luisf\\source\\repos\\financemanager\\infraestructure\\interfaces\\transactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54676CF0-083F-4F3C-AE5D-AE49F48823FB}|Infraestructure\\Infraestructure.csproj|solutionrelative:infraestructure\\interfaces\\transactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54676CF0-083F-4F3C-AE5D-AE49F48823FB}|Infraestructure\\Infraestructure.csproj|c:\\users\\luisf\\source\\repos\\financemanager\\infraestructure\\interfaces\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54676CF0-083F-4F3C-AE5D-AE49F48823FB}|Infraestructure\\Infraestructure.csproj|solutionrelative:infraestructure\\interfaces\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54676CF0-083F-4F3C-AE5D-AE49F48823FB}|Infraestructure\\Infraestructure.csproj|c:\\users\\luisf\\source\\repos\\financemanager\\infraestructure\\interfaces\\budgetrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54676CF0-083F-4F3C-AE5D-AE49F48823FB}|Infraestructure\\Infraestructure.csproj|solutionrelative:infraestructure\\interfaces\\budgetrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{604AD403-D606-497E-80F5-FD905F030FD8}|FinanceManager_API\\FinanceManager_API.csproj|c:\\users\\luisf\\source\\repos\\financemanager\\financemanager_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{604AD403-D606-497E-80F5-FD905F030FD8}|FinanceManager_API\\FinanceManager_API.csproj|solutionrelative:financemanager_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C669D2D7-5E14-4372-A837-763212E9AD01}|Application\\Application.csproj|c:\\users\\luisf\\source\\repos\\financemanager\\application\\services\\budgetservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C669D2D7-5E14-4372-A837-763212E9AD01}|Application\\Application.csproj|solutionrelative:application\\services\\budgetservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C669D2D7-5E14-4372-A837-763212E9AD01}|Application\\Application.csproj|c:\\users\\luisf\\source\\repos\\financemanager\\application\\repositories\\ibudgetrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C669D2D7-5E14-4372-A837-763212E9AD01}|Application\\Application.csproj|solutionrelative:application\\repositories\\ibudgetrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C669D2D7-5E14-4372-A837-763212E9AD01}|Application\\Application.csproj|c:\\users\\luisf\\source\\repos\\financemanager\\application\\dtos\\transactiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C669D2D7-5E14-4372-A837-763212E9AD01}|Application\\Application.csproj|solutionrelative:application\\dtos\\transactiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C669D2D7-5E14-4372-A837-763212E9AD01}|Application\\Application.csproj|c:\\users\\luisf\\source\\repos\\financemanager\\application\\dtos\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C669D2D7-5E14-4372-A837-763212E9AD01}|Application\\Application.csproj|solutionrelative:application\\dtos\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 305,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\luisf\\source\\repos\\FinanceManager\\Infraestructure\\Context\\User.cs",
+              "RelativeDocumentMoniker": "Infraestructure\\Context\\User.cs",
+              "ToolTip": "C:\\Users\\luisf\\source\\repos\\FinanceManager\\Infraestructure\\Context\\User.cs",
+              "RelativeToolTip": "Infraestructure\\Context\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T16:52:10.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\luisf\\source\\repos\\FinanceManager\\Infraestructure\\Interfaces\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Infraestructure\\Interfaces\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\luisf\\source\\repos\\FinanceManager\\Infraestructure\\Interfaces\\UserRepository.cs",
+              "RelativeToolTip": "Infraestructure\\Interfaces\\UserRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T16:51:57.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TransactionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\luisf\\source\\repos\\FinanceManager\\Infraestructure\\Interfaces\\TransactionRepository.cs",
+              "RelativeDocumentMoniker": "Infraestructure\\Interfaces\\TransactionRepository.cs",
+              "ToolTip": "C:\\Users\\luisf\\source\\repos\\FinanceManager\\Infraestructure\\Interfaces\\TransactionRepository.cs",
+              "RelativeToolTip": "Infraestructure\\Interfaces\\TransactionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T16:51:52.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\luisf\\source\\repos\\FinanceManager\\Infraestructure\\Interfaces\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "Infraestructure\\Interfaces\\CategoryRepository.cs",
+              "ToolTip": "C:\\Users\\luisf\\source\\repos\\FinanceManager\\Infraestructure\\Interfaces\\CategoryRepository.cs",
+              "RelativeToolTip": "Infraestructure\\Interfaces\\CategoryRepository.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwBAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T16:51:42.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BudgetRepository.cs",
+              "DocumentMoniker": "C:\\Users\\luisf\\source\\repos\\FinanceManager\\Infraestructure\\Interfaces\\BudgetRepository.cs",
+              "RelativeDocumentMoniker": "Infraestructure\\Interfaces\\BudgetRepository.cs",
+              "ToolTip": "C:\\Users\\luisf\\source\\repos\\FinanceManager\\Infraestructure\\Interfaces\\BudgetRepository.cs",
+              "RelativeToolTip": "Infraestructure\\Interfaces\\BudgetRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T16:50:52.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\luisf\\source\\repos\\FinanceManager\\FinanceManager_API\\Program.cs",
+              "RelativeDocumentMoniker": "FinanceManager_API\\Program.cs",
+              "ToolTip": "C:\\Users\\luisf\\source\\repos\\FinanceManager\\FinanceManager_API\\Program.cs",
+              "RelativeToolTip": "FinanceManager_API\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAwBQAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T16:50:06.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BudgetService.cs",
+              "DocumentMoniker": "C:\\Users\\luisf\\source\\repos\\FinanceManager\\Application\\Services\\BudgetService.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\BudgetService.cs",
+              "ToolTip": "C:\\Users\\luisf\\source\\repos\\FinanceManager\\Application\\Services\\BudgetService.cs",
+              "RelativeToolTip": "Application\\Services\\BudgetService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T16:48:28.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IBudgetRepository.cs",
+              "DocumentMoniker": "C:\\Users\\luisf\\source\\repos\\FinanceManager\\Application\\Repositories\\IBudgetRepository.cs",
+              "RelativeDocumentMoniker": "Application\\Repositories\\IBudgetRepository.cs",
+              "ToolTip": "C:\\Users\\luisf\\source\\repos\\FinanceManager\\Application\\Repositories\\IBudgetRepository.cs",
+              "RelativeToolTip": "Application\\Repositories\\IBudgetRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T16:47:36.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TransactionDTO.cs",
+              "DocumentMoniker": "C:\\Users\\luisf\\source\\repos\\FinanceManager\\Application\\DTOs\\TransactionDTO.cs",
+              "RelativeDocumentMoniker": "Application\\DTOs\\TransactionDTO.cs",
+              "ToolTip": "C:\\Users\\luisf\\source\\repos\\FinanceManager\\Application\\DTOs\\TransactionDTO.cs",
+              "RelativeToolTip": "Application\\DTOs\\TransactionDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T16:47:22.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CategoryDTO.cs",
+              "DocumentMoniker": "C:\\Users\\luisf\\source\\repos\\FinanceManager\\Application\\DTOs\\CategoryDTO.cs",
+              "RelativeDocumentMoniker": "Application\\DTOs\\CategoryDTO.cs",
+              "ToolTip": "C:\\Users\\luisf\\source\\repos\\FinanceManager\\Application\\DTOs\\CategoryDTO.cs",
+              "RelativeToolTip": "Application\\DTOs\\CategoryDTO.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T16:47:18.38Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
